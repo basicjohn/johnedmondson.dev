@@ -17,8 +17,8 @@
     "de": "1v1-Speedball-Duell"
   },
   "summary": {
-    "en": "A phone-first 1v1 paintball duel I'm building alone, with its own design system, a deterministic simulation, and multiplayer in beta.",
-    "de": "Ein 1v1-Paintball-Duell fürs Smartphone, das ich allein baue: eigenes Designsystem, deterministische Simulation, Multiplayer in der Beta."
+    "en": "A 1v1 paintball game built as versioned systems: deterministic simulation, lockstep multiplayer, test-pinned design system.",
+    "de": "Ein 1v1-Paintball-Spiel aus versionierten Systemen: deterministische Simulation, Lockstep-Multiplayer, per Tests abgesichertes Designsystem."
   },
   "excerpt": {
     "en": "A phone-first paintball duel built solo from prototype to beta: a deterministic 120 Hz headless simulation, a WebGL renderer, a print-inspired design system, lockstep multiplayer over a Cloudflare relay, and native shells for iOS, Android, and desktop.",

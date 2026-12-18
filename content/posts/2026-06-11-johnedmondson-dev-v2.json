@@ -16,8 +16,8 @@
     "de": "Diese Website"
   },
   "summary": {
-    "en": "A bilingual Next.js site with its own atomic component library and a CMS that publishes through git.",
-    "de": "Eine zweisprachige Next.js-Website mit eigener Atomic-Komponentenbibliothek und einem CMS, das über Git veröffentlicht."
+    "en": "One content model, two presentations, and publishing as a git commit.",
+    "de": "Ein Inhaltsmodell, zwei Darstellungen, und Veröffentlichen ist ein Git-Commit."
   },
   "excerpt": {
     "en": "A bilingual portfolio and writing site built on Next.js with an atomic design component library and a file-based CMS.",
