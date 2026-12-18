@@ -17,8 +17,8 @@
     "de": "Dashboard für die Software-Lieferkette"
   },
   "summary": {
-    "en": "Front-end engineer on a software supply-chain security platform: four new apps and the move from REST to GraphQL.",
-    "de": "Frontend-Engineer einer Sicherheitsplattform für die Software-Lieferkette: vier neue Apps und die Umstellung von REST auf GraphQL."
+    "en": "Moved a security platform's data layer from REST to GraphQL and built four apps on it.",
+    "de": "Die Datenschicht einer Sicherheitsplattform von REST auf GraphQL umgestellt und vier Apps darauf gebaut."
   },
   "excerpt": {
     "en": "Frontend work on a security intelligence platform: dependency health, repository metrics, and user & feature management at a glance.",

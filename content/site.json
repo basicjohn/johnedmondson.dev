@@ -19,12 +19,12 @@
           "de": "Product Engineer · Full-Stack"
         },
         "lead": {
-          "en": "I design and build web products end to end: the data model, the API, and the interface people use every day.",
-          "de": "Ich entwerfe und baue Webprodukte von Anfang bis Ende: das Datenmodell, die API und die Oberfläche, mit der Menschen jeden Tag arbeiten."
+          "en": "I design and build the whole system, from the schema to the screen.",
+          "de": "Ich entwerfe und baue das ganze System, vom Schema bis zum Bildschirm."
         },
         "bio": {
-          "en": "I started out in graphic design and have been writing front-end code since 2013, mostly React and TypeScript. Over the last few years I've moved down the stack into Go and PostgreSQL, most recently as the only engineer behind Bold Reuse's operations platform. My strongest work is in design systems and UX engineering, where design decisions become working components.",
-          "de": "Angefangen habe ich im Grafikdesign, und seit 2013 schreibe ich Frontend-Code, vor allem mit React und TypeScript. In den letzten Jahren habe ich mich im Stack nach unten gearbeitet, zu Go und PostgreSQL, zuletzt als einziger Entwickler hinter der Betriebsplattform von Bold Reuse. Am stärksten bin ich bei Designsystemen und im UX Engineering, dort, wo aus Designentscheidungen funktionierende Komponenten werden."
+          "en": "I'm a product engineer near Freiburg. I studied graphic design, wrote front-end code for over a decade, and now build full stack in React, TypeScript, Go and PostgreSQL. The common thread is systems: I find the rules underneath a product and build it so it can grow without breaking.",
+          "de": "Ich bin Product Engineer in der Nähe von Freiburg. Ich habe Grafikdesign studiert, über zehn Jahre Frontend-Code geschrieben und baue heute den ganzen Stack mit React, TypeScript, Go und PostgreSQL. Der rote Faden sind Systeme: Ich finde die Regeln, die einem Produkt zugrunde liegen, und baue es so, dass es wachsen kann, ohne zu brechen."
         },
         "searchDescription": "John Edmondson, product engineer in Freiburg, Germany. Full-stack work in React, TypeScript, Go and PostgreSQL: web products designed and built end to end, from the data model to the interface."
       },
@@ -46,12 +46,12 @@
     },
     "about": {
       "work": {
-        "en": "I like working close to product and design. My best work comes from sitting between the two: turning a messy set of requirements into a clear data model, an interface people can follow, and components a team can keep building on. I'm happiest on mission-driven work like sustainability and waste reduction.",
-        "de": "Ich arbeite gern nah an Produkt und Design. Meine beste Arbeit entsteht zwischen den beiden: wenn aus einem Durcheinander von Anforderungen ein klares Datenmodell wird, eine Oberfläche, der man folgen kann, und Komponenten, auf denen ein Team weiterbauen kann. Am liebsten arbeite ich an sinnstiftenden Themen wie Nachhaltigkeit und Abfallvermeidung."
+        "en": "I like work where design, data and operations meet. At Bold Reuse that meant modeling a real-world loop where packaging goes out, comes back, gets washed and goes out again. At Six Pillars it meant connecting an architecture to a pricing model. In my own game it means rules, visuals and copy that are all versioned and tested.",
+        "de": "Ich arbeite gern dort, wo Design, Daten und Betrieb zusammenkommen. Bei Bold Reuse hieß das, einen realen Kreislauf abzubilden: Verpackungen gehen raus, kommen zurück, werden gewaschen und gehen wieder raus. Bei Six Pillars hieß es, eine Architektur mit einem Preismodell zu verbinden. In meinem eigenen Spiel heißt es, dass Regeln, Grafik und Texte versioniert und getestet sind."
       },
       "life": {
-        "en": "I'm originally from Portland, Oregon, and now live just outside Freiburg, Germany. Outside of work I travel, take on house projects, and build small apps that make my own days easier.",
-        "de": "Ich komme ursprünglich aus Portland, Oregon, und lebe heute in der Nähe von Freiburg. In meiner Freizeit reise ich, arbeite an Hausprojekten und baue kleine Apps, die mir den Alltag leichter machen."
+        "en": "I'm originally from Portland, Oregon, and now live near Freiburg. I'm drawn to mission-driven work like sustainability and waste reduction.",
+        "de": "Ich komme ursprünglich aus Portland, Oregon, und lebe heute in der Nähe von Freiburg. Mich ziehen sinnstiftende Themen wie Nachhaltigkeit und Abfallvermeidung an."
       }
     }
   },
